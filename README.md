@@ -10,21 +10,29 @@
 
 ## Ход выполнения
 
+
 ### 1. Запуск тестового контейнера
 Выполнена команда `sudo docker run hello-world` для проверки работоспособности Docker Engine.
+<img width="974" height="695" alt="image" src="https://github.com/user-attachments/assets/051431c1-af5b-4dd3-bb13-682a67dae712" />
+
 
 ### 2. Сборка и запуск кастомного образа
 Создан `Dockerfile`, который берет за основу легковесный образ `nginx:alpine` и копирует туда локальный `index.html`.
 Выполнена сборка образа:
-```bash
+
 sudo docker build -t my-web-app .
 Запущен контейнер с пробросом порта (хост 8080 -> контейнер 80):
+<img width="974" height="695" alt="image" src="https://github.com/user-attachments/assets/1d1303ec-fa32-4f00-9cc9-8b0732462123" />
+
+
 
 bash
 sudo docker run -d -p 8080:80 --name my-web-container my-web-app
 3. Проверка работы
 Выполнен запрос curl http://localhost:8080. Контейнер успешно отдает кастомную страницу.
 Список запущенных контейнеров (docker ps) подтверждает, что контейнер my-web-container работает.
+<img width="974" height="278" alt="image" src="https://github.com/user-attachments/assets/faa0e4d1-f713-4190-88db-c7c0f0aa7c8b" />
+
 
 Итог
 Отработаны базовые команды Docker: run, build, ps. Изучен принцип написания Dockerfile и маппинга портов.
