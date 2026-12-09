@@ -13,7 +13,8 @@
 
 ### 1. Запуск тестового контейнера
 Выполнена команда `sudo docker run hello-world` для проверки работоспособности Docker Engine.
-<img width="974" height="695" alt="image" src="https://github.com/user-attachments/assets/051431c1-af5b-4dd3-bb13-682a67dae712" />
+<img width="974" height="473" alt="image" src="https://github.com/user-attachments/assets/3d4af076-87b7-4358-a4ff-9e015852500f" />
+
 
 
 ### 2. Сборка и запуск кастомного образа
